@@ -1,0 +1,87 @@
+THE LOST SUTRO BATHS
+San Francisco • March 1896
+
+A ten-second architectural interpretation of the opening-era baths at
+Lands End. The camera remains inside the hall throughout the shot.
+This is a reconstruction, not archival footage or a measured survey.
+
+REFERENCE REGISTER
+
+1. Sutro1896.jpg — supplied with the project. Primary visual reference,
+   inspected directly. The composition follows the long bath to the left,
+   the transverse tanks and bridges, green arches, suspended lights,
+   clock court and tiered spectators at right. The reference was not
+   composited into the film or used as a texture.
+
+2. National Park Service, Golden Gate National Recreation Area
+   Sutro Baths — site history, opening period and visitor facilities.
+   https://www.nps.gov/goga/learn/historyculture/sutro-baths.htm
+   Historical background and physical history — tank types and scale,
+   enclosing glass structure, galleries and recreational equipment.
+   https://www.nps.gov/goga/learn/historyculture/upload/sutro_history.pdf
+   https://www.nps.gov/goga/learn/historyculture/upload/Sutro-Physical-History.pdf
+
+3. Wikimedia Commons — "Sutro Baths interior, circa 1896.jpg"
+   Period postcard catalogue reference; artist not established here.
+   https://commons.wikimedia.org/wiki/File:Sutro_Baths_interior,_circa_1896.jpg
+
+4. OpenSFHistory, Western Neighborhoods Project, San Francisco
+   Sutro Baths photographic collection — early construction and
+   opening-era views. "Signs of Sutro Baths" — circulation and stairs.
+   https://opensfhistory.org/Photoset/Sutro_Baths
+   https://www.opensfhistory.org/osfhcrucible/2016/12/
+
+The online references above were consulted through indexed descriptions
+and excerpts, not a frame-by-frame examination of the archival originals.
+No external photograph, illustration, scanned plan or sound recording
+is redistributed in the film.
+
+RECONSTRUCTION NOTES
+
+The long arm of the L-shaped bath is about 84 m (275 ft). Five smaller
+saltwater tanks use the approximately 28 by 75 ft module. A seventh,
+freshwater plunge is represented on a similar footprint. The clock,
+bay spacing, paint, costume palette, grandstand and cabin counts,
+coastal forms, sun position and visitor activity are artistic choices.
+The crowd is simplified and animated in groups and individual figures.
+The water uses animated shading, travelling wakes and modelled breakers
+rather than a hydrodynamic simulation. The exterior is a backdrop seen
+through the glass, not a separate exterior shot.
+
+ASSETS AND SOUND
+
+Original procedural geometry and material networks: hall, ironwork,
+decks, opal lights, tile, glass, pools, visitors, birds and headlands.
+All surface patterns are generated inside Blender; no image textures,
+external asset libraries or linked models are needed.
+Original synthesized stereo mix, 48 kHz: a short divided-string theme,
+distant nonverbal crowd murmur, splashes, gull calls and surf, with
+simulated hall reflections. No recorded dialogue, third-party music,
+sample packs or location recordings were used.
+
+EDITION AND PLAYBACK
+
+Sutro1896-Cinema.mp4 — UHD raster edition, 3840 x 2160, 24 fps,
+240 frames, 10.000 seconds, H.264 with stereo AAC. Rendered from
+evaluated Blender geometry, poses and camera matrices with a separate
+OpenGL renderer. Shadow maps, reflected views, procedural water,
+atmospheric scattering and lens effects approximate the Cycles look;
+this is not a 256-sample Cycles movie.
+
+Sutro1896-Cinema.blend — editable Blender 4.5 project in metres.
+Frames 1–48 establish the hall; 49–120 descend; 121–192 skim the
+baths; 193–240 tilt to the canopy. The sound strip starts on frame 1.
+The nine collections separate the baths, iron, galleries, pendants,
+visitors, swimmers, coast, light and camera. Mesh batches can be
+separated by selecting linked geometry in Edit Mode.
+
+For a path-traced edition select an available device in Blender's
+Preferences > System > Cycles Render Devices. The project is set to
+Cycles, 256 samples with adaptive sampling, OpenImageDenoise, AgX,
+motion blur and animated focus. Render Animation writes a separate
+Sutro1896-Master.mp4 alongside the project. On a long render, use
+an image sequence and combine it with the packed mix after completion.
+
+Production tools: Blender 4.5, Python, NumPy, SciPy, pyglet/OpenGL,
+Pillow and FFmpeg via imageio-ffmpeg. The creation scripts are in
+utils/ in the workspace. They are not needed to open the Blender file.
